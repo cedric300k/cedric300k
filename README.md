@@ -1,4 +1,4 @@
-# Hi! I'm cedric300k :D
+## Hi! I'm cedric300k :D
 
 I'm currently a hobbyist who's passionate about ML/AI Engineering.
 
