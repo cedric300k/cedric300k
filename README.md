@@ -23,4 +23,4 @@ I'm currently a hobbyist who's passionate about ML/AI Engineering.
 ---
 
 ### Contact
-**[codingcashew@gmail.com]**
+**codingcashew@gmail.com**
