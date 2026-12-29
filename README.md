@@ -6,7 +6,7 @@ I'm currently a hobbyist who's passionate about ML/AI Engineering
 
 ### About Me
 - I’m working on **(no project yet)**
-- I’m learning **SQL**
+- I’m learning **RAG**
 
 ---
 
