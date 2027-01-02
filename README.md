@@ -5,8 +5,8 @@ I'm currently a hobbyist who's passionate about ML/AI Engineering
 ---
 
 ### About Me
-- I’m working on **(no project yet)**
-- I’m learning **AI Coding (on boot.dev)**
+- I’m working on **[Semantic File Explorer](https://github.com/cedric300k/semantic-file-explorer)**
+- I’m learning **[AI Coding](https://www.boot.dev/courses/learn-ai-coding)**
 
 ---
 
